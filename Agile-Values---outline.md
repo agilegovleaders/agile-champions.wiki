@@ -39,3 +39,6 @@ Courage
 * do our best, ownership of our decisions, learn from our failures, admit when we need help
 * have courage to have short-term failure to avoid bigger failures later
 * must have courage to defend your Agile methodology - even if supervisors and management objects.
+
+
+- Course on agile concepts. Build your agile cred. Create a GitHub acct, etc
